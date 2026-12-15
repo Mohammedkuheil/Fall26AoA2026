@@ -10,3 +10,4 @@
 
 - **`Assignment-3/`** — Empirical Time and Space Analysis of Sorting Algorithms:
   - C++ implementation (`assignment3_sorting.cpp`) comparing **Selection Sort**, **Bubble Sort**, **Quick Sort**, and **Merge Sort** across input sizes `5` and `100` in both sorted and reverse-sorted orders (averaged over 3 runs per case), tracking execution time, auxiliary space, comparisons, and swaps.
+- **`Assignment-4/`** — Minimum Spanning Tree using Prim's Algorithm starting from vertex `A` (step-by-step trace table, ordered MST edges, MST diagram, and total cost = `15`).
